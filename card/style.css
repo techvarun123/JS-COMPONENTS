@@ -23,11 +23,13 @@
 
 #container {
     display: flex;
-    justify-content: space-evenly; /* Centers items horizontally next to each other */
-    align-items: center;     /* Centers items vertically */
-    gap: 30px;               /* Adds clean spacing between the cards */
-    height: 100vh;
-    width: 100vw;            /* Fixed typo: changed 'wh' to 'vw' */
+    justify-content: center;
+    align-items: center;
+    gap: 32px;
+    min-height: 100vh;
+    width: 100%;
+    padding: 32px;
+    flex-wrap: wrap;
 }
 
 /* css property of form */
@@ -44,15 +46,11 @@ body {
     font-family: Arial, sans-serif;
     background: #f2f4f7;
     min-height: 100vh;
-
-    display: flex;
-    justify-content: center;
-    align-items: center;
 }
 
 /* Form container */
 form {
-    width: 400px;
+    width: min(400px, 100%);
     background: white;
     padding: 30px;
     border-radius: 12px;
@@ -139,31 +137,34 @@ button:hover {
 
 /* css for card */
 #card{
-    height: 230px;
-    max-width: 400px;
-    
-    border: 1px solid ;
+    min-height: 250px;
+    width: min(420px, 100%);
+    border: 1px solid #e3e8f0;
+    border-radius: 18px;
     display: flex;
     flex-direction: row;
-
-    justify-content: flex-start; 
-    align-items: center;     
-    padding:20px;
-   display: none;
+    justify-content: flex-start;
+    align-items: center;
+    padding: 28px;
+    background: linear-gradient(135deg, #ffffff 0%, #f7f9fc 100%);
+    box-shadow: 0 16px 40px rgba(28, 43, 69, 0.12);
+    display: none;
 }
 .card{
     display: flex;
 }
 #img {
-    border: 2px;
+    border: 3px solid #ffffff;
     display: flex;
     justify-content: center;
     align-items: center;
-    height:120px;
-    min-width: 120px;
+    height: 112px;
+    min-width: 112px;
     border-radius: 50%;
-    margin-right:20px ;
-   overflow: hidden;
+    margin-right: 22px;
+    overflow: hidden;
+    background: #e8edf5;
+    box-shadow: 0 4px 14px rgba(28, 43, 69, 0.16);
 }
 #img img{
     width: 100%;
@@ -172,27 +173,76 @@ button:hover {
     object-fit: cover;
 }
 #info{
-    
     display: flex;
     flex-direction: column;
-    gap: 5px;
+    gap: 8px;
+    min-width: 0;
+    flex: 1;
 }
 #info i{
-    color:rgb(84, 80, 80);
-    margin-right:8px;
-
-
+    color: #64748b;
+    margin-right: 9px;
+    width: 15px;
 }
  #name{
-     width: 100%;
-    text-align: center;
-    font-size: 18px;
-
-
+    width: 100%;
+    text-align: left;
+    font-size: 24px;
+    line-height: 1.2;
+    font-weight: 700;
+    color: #172033;
+    overflow-wrap: anywhere;
 }
 #cardrole{
     width: 100%;
     font-size: 14px;
-    text-align: center;
-    color: rgb(37, 35, 35);
+    text-align: left;
+    color: #526179;
+    margin-bottom: 4px;
+}
+#card hr {
+    width: 100%;
+    border: 0;
+    border-top: 1px solid #e3e8f0;
+}
+#info .card {
+    align-items: flex-start;
+    color: #354258;
+    font-size: 13px;
+    line-height: 1.4;
+    overflow-wrap: anywhere;
+}
+
+@media (max-width: 480px) {
+    #container {
+        padding: 20px 14px;
+        gap: 24px;
+    }
+
+    form {
+        padding: 22px 18px;
+    }
+
+    input[type="text"],
+    input[type="number"],
+    input[type="tel"],
+    input[type="email"],
+    textarea {
+        width: calc(100% - 100px);
+    }
+
+    #card {
+        padding: 22px 18px;
+        gap: 16px;
+    }
+
+    #img {
+        height: 84px;
+        min-width: 84px;
+        margin-right: 0;
+    }
+
+    #name {
+        font-size: 20px;
+    }
 }
