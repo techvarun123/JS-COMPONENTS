@@ -3,76 +3,51 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link  rel="stylesheet" href="style.css">
-    <link rel="stylesheet" 
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"> 
+    <meta name="theme-color" content="#f5f7fb">
+    <title>Open roles | Nextmove</title>
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div id="container">
-        <div>
-      <form>
-        <!-- 1. Paired label 'for' with input 'id' -->
-        <label for="username">NAME:</label>
-        <input id="username" type="text" required>
-        <br>
-        <label for="role">Designation:</label>
-        <input id="role" type="text" required>
-        <br>
-        <label id=>GENDER:</label>
-        <input id="male" name="gender" type="radio" value="MALE" required><label for="male">MALE</label>
-        <input id="female" name="gender" type="radio" value="FEMALE"><label for="female">FEMALE</label>
-        <br>
-        <label for="phoneno">PHONE NO.</label> <input id="phoneno" type="number" inputmode="tel" autocomplete="tel" required>
-        <br>    
-        <label for="email">GMAIL</label><input id="email" type="email" required>
-        <br>
-         <label for="add">ADDRESS</label>
-        <textarea id="add" required></textarea>
-        <br>
-        <div style="display:flex; gap:30px;  "  >  
-        <label for="profile" id="profile"><b>PROFILE</b></label>
-        <input type="file" id="fileinp" name="profile" required>
-        <div id="btn">UPLOAD PIC</div>
-        </div>  
-        <BR>
-            <BR>
-        <button id="submit" type="submit">SUBMIT</button>
-    </form> 
-        </div>
-    <div id="card">
-        <div id="img"><img ></div>
-<div id="info"> 
-<div  class="card"> 
-        <p id="name">NAME</p>
-</div>
-<div class="card" id="crole">
-        <p id="cardrole">ROLE</p>
-</div>
-<hr/>
-<div class="card" id="gen">
-        <i class="fa-solid fa-venus-mars"></i>
-        <p id="cardgender"> </p>
-</div>
-<div class="card" id="ph">
-        <i class="fa-solid fa-phone"></i>
-        <p id="cardphone"></p>
-</div>
+    <main class="page">
+        <header class="masthead">
+            <a class="brand" href="#" aria-label="Nextmove home">
+                <span class="brand-mark" aria-hidden="true">n</span>
+                <span>nextmove</span>
+            </a>
+            <span class="header-note">A better place to find your next role</span>
+        </header>
 
-<div  class="card" id="cardem">
-    <i class="fa-solid fa-envelope"></i>
-    <p id="cardemail"></p>
-</div>
+        <section class="intro" aria-labelledby="page-title">
+            <p class="eyebrow">YOUR NEXT CHAPTER STARTS HERE</p>
+            <h1 id="page-title">Find work that <span>moves you.</span></h1>
+            <p class="intro-copy">Thoughtful opportunities from teams building what’s next.</p>
+        </section>
 
-<div  class="card" id="add">
-    <i class="fa-solid fa-location-dot"></i>
-    <p id="cardaddress"></p>
-</div>
-        </div>
-         </div>
-       
-    </div>
-    </div>
+        <section class="listings" aria-labelledby="listings-title">
+            <div class="listings-heading">
+                <div>
+                    <p class="eyebrow">SAMPLE OPPORTUNITIES</p>
+                    <h2 id="listings-title">Featured opportunities</h2>
+                </div>
+                <p id="results-count" class="results-count" aria-live="polite"></p>
+            </div>
+
+            <label class="search" for="job-search">
+                <svg aria-hidden="true" viewBox="0 0 24 24" fill="none">
+                    <circle cx="10.8" cy="10.8" r="6.8"></circle>
+                    <path d="m16 16 4.2 4.2"></path>
+                </svg>
+                <input id="job-search" type="search" placeholder="Search roles, companies, or locations">
+                <kbd>/</kbd>
+            </label>
+
+            <div id="job-grid" class="job-grid"></div>
+            <p id="empty-state" class="empty-state" hidden>No roles match that search. Try another keyword.</p>
+        </section>
+
+        <footer class="footer">A little closer to work you love. <span>© 2026 Nextmove</span></footer>
+    </main>
     <script src="script.js"></script>
 </body>
 </html>
